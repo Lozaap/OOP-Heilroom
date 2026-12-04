@@ -1,0 +1,15 @@
+# Build output
+target/
+web/heirloom.jar
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Operating systems
+.DS_Store
+Thumbs.db

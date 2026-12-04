@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Heirloom · play in the browser</title>
+    <script src="https://cjrtnc.leaningtech.com/5.0/loader.js"></script>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #0f0b16;
+            color: #ede8f5;
+            font-family: ui-monospace, Menlo, Consolas, monospace;
+        }
+        h1 {
+            color: #e8b13a;
+            letter-spacing: 0.1em;
+        }
+        #game {
+            width: 1140px;
+            height: 700px;
+        }
+        p, a {
+            color: #9a90ad;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <h1>HEIRLOOM</h1>
+    <div id="game"></div>
+    <p>
+        Click the game so that it receives the keyboard. Loading Java takes a few seconds.
+        Built with <a href="https://cheerpj.com/">CheerpJ</a>.
+    </p>
+</main>
+<script type="module">
+    await cheerpjInit({ version: 21 });
+    cheerpjCreateDisplay(-1, -1, document.getElementById("game"));
+    await cheerpjRunJar("/app/heirloom.jar");
+</script>
+</body>
+</html>
